@@ -14,8 +14,9 @@ export function useYjs(roomId) {
   useEffect(() => {
     if (!roomId) return
 
-    // Route through Vite proxy (vite.config.js should proxy /yjs -> ws://localhost:1234)
-    const WS_URL = 'ws://localhost:3000/yjs'
+const WS_URL = "wss://whiteboard-ws.pagalavansfd.repl.co";
+
+
 
     const provider = new WebsocketProvider(WS_URL, roomId, doc, {
       retryDelay: 1500,

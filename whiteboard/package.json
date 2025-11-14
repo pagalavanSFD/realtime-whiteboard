@@ -15,7 +15,8 @@
     "react-dom": "^18.3.1",
     "react-konva": "^18.2.8",
     "ws": "^8.18.3",
-    "y-websocket": "^1.5.4"
+    "y-websocket": "^1.5.4",
+    "yjs": "^13.6.27"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
